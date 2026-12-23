@@ -4,6 +4,10 @@ import kudosGroups from '#lib/assets/projects/class-kudos-kudos-groups.png?enhan
 import kudosWelcome from '#lib/assets/projects/class-kudos-welcome.png?enhanced&w=1600;1000;600;320';
 import kudosStudentRewards from '#lib/assets/projects/class-kudos-student-rewards.png?enhanced&w=1600;1000;600;320';
 import kudosToday from '#lib/assets/projects/class-kudos-today.png?enhanced&w=1600;1000;600;320';
+import waresHome from '#lib/assets/projects/wares-and-whispers-home.png?enhanced&w=1600;1000;600;320';
+import waresTown from '#lib/assets/projects/wares-and-whispers-town.png?enhanced&w=1600;1000;600;320';
+import waresShop from '#lib/assets/projects/wares-and-whispers-shop.png?enhanced&w=1600;1000;600;320';
+import waresParty from '#lib/assets/projects/wares-and-whispers-party.png?enhanced&w=1600;1000;600;320';
 import classChron from '#lib/assets/projects/class-chron.jpg?enhanced&w=1600;1000;600;320';
 import alpenglow from '#lib/assets/projects/alpenglow-learning.jpg?enhanced&w=1600;1000;600;320';
 import burch from '#lib/assets/projects/burch-4-b-street.jpg?enhanced&w=1600;1000;600;320';
@@ -73,6 +77,44 @@ export const projects: Project[] = [
 				src: kudosToday,
 				alt: "The teacher's Today page showing attendance for Period 1 with buttons to launch the welcome screen and board.",
 				caption: 'Today'
+			}
+		]
+	},
+	{
+		slug: 'wares-and-whispers',
+		name: 'Wares & Whispers',
+		featured: true,
+		summary: 'A free town, shop and shopkeeper generator for D&D campaigns.',
+		about:
+			'One click builds a town sized like a real medieval one, with every shop stocked, priced and run by a keeper with a voice, a quirk and a rumor to share. The same families run the shops everywhere, so players come to know them. Dungeon Masters can save towns to a campaign and track what the party buys, hears and gets up to.',
+		highlights: [
+			'Seeded generation with versioned content, so a shared link keeps rebuilding the same town as new names and rumors are added.',
+			'Keepers remember the party: standing changes their greetings and prices, and word travels to their relatives in other towns.',
+			'Players follow along on their phones through a live link. They need no account, and anything the DM holds back is never sent.',
+			'A built-in MCP server lets supporters connect AI assistants like Claude to plan and save towns.'
+		],
+		tech: ['SvelteKit', 'TypeScript', 'Supabase', 'Postgres', 'Prisma', 'Vercel'],
+		links: { live: 'https://waresandwhispers.com' },
+		screenshots: [
+			{
+				src: waresHome,
+				alt: 'The Wares & Whispers home page, with a button to roll a town and a sample shopkeeper card showing a greeting, quirks and a rumor.',
+				caption: 'Home'
+			},
+			{
+				src: waresTown,
+				alt: 'A generated coastal town called Brinebridge, with its population, what it is known for, and how many of each shop it has.',
+				caption: 'Generated town'
+			},
+			{
+				src: waresShop,
+				alt: "An apothecary's shop card: the gnome keeper's greeting, bargaining style and rumor beside a stock list with prices.",
+				caption: 'Shop and keeper'
+			},
+			{
+				src: waresParty,
+				alt: "The Party page: each shopkeeping family's standing with the party, the keepers they have met and what they bought.",
+				caption: 'Party tracking'
 			}
 		]
 	},
